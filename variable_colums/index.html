@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root{
+            --background-color:red;
+            --square-width:200px
+        }
+        .container{
+            height: var(--square-width);
+            width: 500px;
+            border: 2px solid;
+            /* background-color: var(--background-color); */
+            columns: 100px 3;
+            column-rule: 2px groove green ;
+            column-gap: 30px;
+             column-span: all;
+             color: blue;
+              column-span: all;
+        }
+        .example-span {
+  column-count: 3;
+}
+.example-span h2 {
+  column-span: all;
+  text-align: center;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum, mollitia. Iure assumenda dicta, ducimus aperiam ullam iste nulla quis odio beatae quaerat accusamus ad temporibus excepturi neque qui minima dignissimos animi, quas nostrum in perferendis at amet? Minima natus harum iusto aperiam blanditiis incidunt. Nam odio numquam eius eum veritatis tempora dolor vitae quae corporis minima! Velit, consequuntur porro? A alias dolorem dolores eius doloribus ratione velit voluptates nulla sed excepturi quae, ut labore odit voluptatibus eaque saepe vero culpa exercitationem similique vel voluptatem porro repudiandae enim eveniet? Vero repudiandae velit modi, impedit neque consectetur autem facere exercitationem laborum officiis?</p>
+    </div>
+    <div class="example-span">
+  <h2>Heading Spanning All Columns</h2>
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ex, veritatis, quaerat sint perspiciatis quia voluptatibus possimus fugit numquam consequuntur voluptates reiciendis deserunt ut voluptate dignissimos earum debitis, corporis totam vero nesciunt? Debitis quidem consequuntur unde ipsam, odio dicta corporis, quas quaerat eum suscipit dignissimos nam commodi eveniet soluta. Cum dolorum itaque harum illo nam repellat similique ut quaerat temporibus a animi magnam et ullam eum aperiam laborum ipsa expedita, sit est sequi adipisci fugiat provident? Quisquam voluptatem aliquid officiis, quam rerum repellat? Ut voluptates dignissimos alias voluptatibus ea officia recusandae eos, placeat a mollitia corporis saepe excepturi id, accusamus quisquam.
+  </p>
+</div>
+</body>
+</html>

@@ -1,0 +1,5 @@
+ .container{
+     margin: 30px auto; padding: 15px; border: 1px solid black;}
+     .child-div{
+        margin: 30px auto; padding: 15px; border: 1px solid black;
+     }

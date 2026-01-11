@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            height: 200px;
+            width: 200px;
+            border:  2px solid black;
+            text-align: center;
+            /* align-items: center;
+            display: flex;
+            justify-content: center; */
+            float: right    ;
+            margin: auto;
+            margin-top: 100px;
+        }
+        .box:hover{
+            /* transform: scale(1.5 , 1.5);         */
+
+
+            /* transform: translate3d(50px, 20px, 30px); */
+
+            transform: scale3d(1.5,2,1.2);
+            opacity: 0.5;
+        }
+        .box{
+            height: 150px;
+            width: 150px;
+            background-color: aqua;
+            /* transform: scale(1, 1);
+            transition: transform 0.5s ease ;
+          transform: rotate(40deg); */
+
+
+          /* transform: translate3d(0px, 0px, 0px);
+          transition: transform 0.5s ease; */
+
+          transform: scale3d(1, 1, 1,);
+          transition: transform 2s ease .5s;
+        }
+        /* Using Flexbox */
+        
+.navbar {
+  display: flex;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+.navbar li a {
+  display: block;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+.float-nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #444;
+}
+.float-nav li {
+  float: left;
+}
+.float-nav li a {
+  display: block;
+  color: white;
+  padding: 12px 18px;
+  text-decoration: none;
+}
+.float-nav li a:hover {
+  background-color: #222;
+}
+
+.basic-dropdown ul {
+  display: flex;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #333;
+}
+.basic-dropdown li {
+  position: relative;
+}
+.basic-dropdown li a {
+  display: block;
+  color: white;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+.basic-dropdown .dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+}
+.basic-dropdown .dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+}
+.basic-dropdown .dropdown:hover .dropdown-content {
+  display: block;
+}
+.basic-dropdown .dropdown-content a:hover {
+  background-color: #ddd;
+}
+
+.content {
+  counter-reset: para;
+}
+p::before {
+  counter-increment: para;
+  content: counter(para) ". ";
+  color: #007BFF;
+}
+.button {
+  /* position: relative; */
+  /* top: 0; */
+  /* left: 0; */
+  transition: all 0.3s ease;
+    transform: translate(0px,0px);
+    
+}
+.button:hover {
+  /* position: relative; */
+  /* top: 5px; */
+  /* left: 15px; */
+  transform: translate(10px,20px)
+
+}
+.transition-example2 {
+  width: 100px;
+  height: 100px;
+  background-color: #2ecc71;
+  color: white;
+  padding: 10px;
+  opacity: 1;
+  transition: width 0.5s ease-in-out, opacity 0.3s linear; /* Transition width and opacity */
+}
+.transition-example2:hover {
+  width: 150px;
+  opacity: 3.5;
+}
+@keyframes slideIn {
+  0% { transform: translateX(-100px); }
+  50%{ transform: translateX(200px);}
+  100% { transform: translateX(0); }
+}
+.keyframes-example2 {
+  width: 100px;
+  height: 100px;
+  background-color: #e74c3c;
+  color: white;
+  padding: 10px;
+  /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+  animation: slideIn 2.5s ease-in-out infinite;
+}
+.scrollable-text {
+  width: 300px;
+  height: 100px;
+  overflow: auto;
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+    </style>
+</head>
+<body>
+    <div class="keyframes-example2">Slide in from left</div>
+<div class="transition-example2">Hover to change width and opacity</div>
+    <button class="button">Hover Me</button>
+    <!-- <div class="container">
+        <div class="box"></div>
+    </div> -->
+    <nav class="navbar">
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+
+<nav class="float-nav">
+  <ul>
+    <li><a href="#">Shop</a></li>
+    <li><a href="#">Cart</a></li>
+    <li><a href="#">Account</a></li>
+  </ul>
+</nav>
+    
+
+<nav class="basic-dropdown">
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li class="dropdown">
+      <a href="#" class="dropbtn">Services</a>
+      <div class="dropdown-content">
+        <a href="#">Web Design</a>
+        <a href="#">SEO</a>
+        <a href="#">Marketing</a>
+      </div>
+    </li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="content">
+  <p>Paragraph text</p>
+  <p>Paragraph text</p>
+  <p>Paragraph text</p>
+</div>
+<div class="scrollable-text">
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+</div>
+</body>
+</html>

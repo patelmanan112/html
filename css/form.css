@@ -1,0 +1,104 @@
+body{
+    background-color: rgb(168, 128, 205);
+}
+.main{
+  display: flex;
+ justify-content: center;
+ margin-top: 100px;   
+}
+.container{
+    /* border: 2px solid black; */
+    height: 600px;
+    width: 800px;
+ display: flex;
+ justify-content: center;
+ border-radius: 30px;
+}
+.photo{
+    height: 600px;
+    width: 400px;
+    /* border-radius: 30px; */
+    /* border: 2px solid black; */
+   border-bottom-left-radius: 30px;
+   border-top-left-radius: 30px;
+
+}
+.form{
+     height: 600px;
+    width: 400px;
+     /* border-radius: 30px; */
+    border: 2px solid black;
+    background-color: black;
+    border-top-right-radius: 30px;
+   border-bottom-right-radius: 30px;
+}
+.heading{
+    font-size: 30px;
+    color: white;
+    margin-top: 50px;
+    margin-left: 100px;
+}
+.name{
+    margin-top: 70px;
+    margin-left: 60px;
+    height: 20px;
+    width: 260px;
+    border: 0px;
+     border-bottom: 2px solid gray;
+    background-color: black;
+}
+.birthdate{
+        margin-top: 30px;
+    margin-left: 60px;
+    height: 30px;
+        border: 0px;
+    width: 260px;
+    color: gray;
+     border-bottom: 2px solid gray;
+    background-color: black;
+    
+}
+.gender{
+        margin-top: 30px;
+    margin-left: 60px;
+    height: 30px;
+     border: 0px;
+    width: 260px;
+        color: grey;
+     border-bottom: 2px solid gray;
+    background-color: black;
+}
+.email{
+     margin-top: 30px;
+    margin-left: 60px;
+    height: 26px;
+     border: 0px;
+    width: 260px;
+     border-bottom: 2px solid gray;
+    background-color: black;
+}
+.phone{
+      margin-top: 30px;
+    margin-left: 60px;
+    height: 26px;
+    width: 260px;
+     border: 0px;
+     border-bottom: 2px solid gray;
+    background-color: black;
+}
+.submit{
+    margin-top: 30px;
+    margin-left: 120px;
+    height: 40px;
+    width: 130px;
+    border-radius: 20px;
+    background-color: green;
+    color: white;
+    font-size: 20px;
+
+}
+#photo{
+    height: 604px;
+     border-bottom-left-radius: 30px;
+   border-top-left-radius: 30px; 
+}

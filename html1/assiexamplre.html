@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mega Form</title>
+</head>
+<body>
+  <header><h1 id="form-title">CodingGita University - Admission + Internet Survey Form</h1></header>
+  <p id="form-description">Please fill out the form completely. Your admission will be considered along with the internet usage survey for research purposes.</p>
+  <form action="#" method="post" aria-labelledby="form-title" aria-describedby="form-intro">
+    <input type="hidden" name="form_version" id="form_version" value="v1.0"/>
+    <fieldset>
+      <legend>Section 1: Personal Information</legend>
+      <div>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" required placeholder="Enter your full name" aria-label="Full Name" autocomplete="name" tabindex="1"/>
+      </div>
+      <br>
+      <br>
+      <div>
+        <label for="father">Father's Name</label>
+        <input type="text" id="father" name="father" required placeholder="Enter your father's name"  autocomplete="additional-name" tabindex="2"/>
+      </div>
+      <br>
+      <div>
+        <label for="mother">Mother's Name</label>
+        <input type="text" id="mother" name="mother" required placeholder="Enter your mother's name" autocomplete="additional-name" tabindex="3"/>
+      </div>
+      <div>
+        <br>
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required placeholder="Enter your email address"  autocomplete="email" tabindex="4"/>
+      </div>
+      <br>
+      <div>
+        <label for="phone">Phone Number</label>
+        <small id="phonr_hint">Enter a 10-digit number between 6000000000 and 9999999999</small><br/>
+        <input type="tel" id="phone" name="phone" required min="6000000000" max="9999999999" aria-describedby="phone_hint" inputmode="numeric" tabindex="5"/>
+      </div>
+      <br>
+      <div>
+        <label for="dob">DOB</label>
+        <input type="date" id="dob" name="dob" required>
+      </div>
+      <br>
+      <div>
+        <label for="gender">Gender:</label>
+        <input type="radio" id="male" name="gender" value="Male">Male
+        <input type="radio" id="female" name="gender" value="Female">Female
+        <input type="radio" id="other" name="gender" value="Other">Other
+      </div>
+      <br>
+      <div>
+        <label for="nationality">Nationality:</label>
+        <input type="radio" id="indian" name="nationality" value="Indian">Indian
+        <input type="radio" id="nri" name="nationality" value="NRI">NRI
+        <input type="radio" id="other" name="nationality" value="Other">Other
+      </div>
+      <br>
+      <div>
+        <label for="photo">Upload Photo:</label>
+        <input type="file" id="file" name="photo" value="Upload photo" aria-label="Upload Photo, JPG or PNG only" required accept=".jpg,.jpeg,.png,image/*"tabindex="6"/>
+      </div>
+    </fieldset>
+    <br>
+    <br>
+    <fieldset>
+      <legend>Section 2: Academic Information</legend>
+      <div>
+        <label for="qualification">Highest Qualification:</label>
+        <select id="qualification" name="qualification" required>
+          <option value="highschool">High School</option>
+          <option value="bachelor">Bachelor's Degree</option>
+          <option value="master">Master's Degree</option>
+          <option value="phd">Ph.D.</option>
+        </select>
+      </div>
+      
+      </div>
+    </fieldset>
+  </form>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .transparent-color-example1 {
+  color: transparent;
+  background-color: #ccc;
+  padding: 10px;
+  width: 200px;
+  height: 100px;
+}
+.current-color-example2 {
+  color: blue;
+  background-color:  #f0f0f0;
+  padding: 10px;
+  width: 200px;
+  height: 100px;
+  color: rgb(195, 39, 39); /* Override for readability */
+}
+.transparent-bg-example1 {
+  color: black;
+  background-color: transparent;
+  border: 2px dashed #333;
+  padding: 10px;
+  width: 200px;
+  height: 100px;
+}
+.parent-color {
+  color: teal;
+}
+.inherit-color-example1 {
+  color: inherit;
+  background-color: #f0f0f0;
+  padding: 10px;
+  width: 200px;
+  height: 100px;
+}
+.bg-image-example2 {
+  background-image: linear-gradient(to right, #ff6b6b, #4ecdc4 ,#14b349);
+  padding: 10px;
+  width: 200px;
+  height: 150px;
+  color: white;
+  transform: rotate(45deg);
+  transform-origin: bottom;
+}
+.bg-repeat-example1 {
+  background-image: url('https://www.w3schools.com/css/img_tree.png');
+  background-repeat: no-repeat;
+  padding: 10px;
+  width: 200px;
+  height: 150px;
+  color: black;
+}
+.bg-clip-example1 {
+  background-color: #3498db;
+  background-clip: padding-box;
+  border: 5px dashed #333;
+  padding: 15px;
+  width: 200px;
+  height: 150px;
+  color: white;
+}
+.bg-origin-example1 {
+  background-image: url('https://www.w3schools.com/css/img_tree.png');
+  background-origin: border-box;
+  background-repeat: no-repeat;
+  border: 5px solid #333;
+  padding: 15px;
+  width: 200px;
+  height: 150px;
+  color: black;
+}
+.bg-shorthand-example2 {
+  background: #ecf0f1 url('https://www.w3schools.com/css/img_tree.png') no-repeat 10px 10px / 80px 80px, url('https://www.w3schools.com/css/img_fjords.jpg') no-repeat bottom right / 100px 100px;
+  padding: 10px;
+  width: 300px;
+  height: 200px;
+  color: black;
+}
+.container div{
+  height: 100px;
+  width: 100px;
+  background-color: rgb(195, 255, 0);
+  border: 2PX solid black;
+  transform:  perspective(150px) rotate3d(1,4,3,31deg);
+  transition: all .7s ease-in;
+  margin: auto;
+}
+.container div:hover{
+  background-color: blueviolet;
+  width: 250px;
+}
+    </style>
+</head>
+<body>
+    <div class="transparent-color-example1">Transparent text on gray background</div>
+    <div class="current-color-example2">Text with blue color and matching background</div>
+    <div class="transparent-bg-example1">Text with transparent background</div>
+    <div class="parent-color">
+  <div class="inherit-color-example1">Inherited teal text</div>
+</div>
+<div class="bg-image-example2">Linear gradient from red to cyan</div>
+<div class="bg-repeat-example1">Non-repeating tree image</div>
+<div class="bg-clip-example1">Blue background clipped to padding area</div>
+<div class="bg-origin-example1">Tree image positioned from border</div>
+<div class="bg-shorthand-example2">Multiple backgrounds with different positions</div>
+<div class="container">
+  <div></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,80 @@
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.keyframes-example1 {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  color: white;
+  padding: 10px;
+  animation: fadeIn 1s ease;
+}
+@keyframes slideIn {
+  0% { transform: translateX(-100px); }
+  100% { transform: translateX(0); }
+}
+.keyframes-example2 {
+  width: 100px;
+  height: 100px;
+  background-color: #e74c3c;
+  color: white;
+  padding: 10px;
+  animation: slideIn 0.5s ease;
+}
+@keyframes fadeEffect {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.animation-name-example1 {
+  width: 100px;
+  height: 100px;
+  background-color: #2ecc71;
+  color: white;
+  padding: 10px;
+  animation-name: fadeEffect;
+  animation-duration: 1s;
+}
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes scale {
+  from { transform: scale(0.5); }
+  to { transform: scale(1); }
+}
+.animation-name-example2 {
+  width: 100px;
+  height: 100px;
+  background-color: #f1c40f;
+  color: black;
+  padding: 10px;
+  animation-name: fade, scale;
+  animation-duration: 0.5s,0.5s;
+}
+.ball{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-color: green;
+    animation: ballthrow 3s infinite alternate;
+    transition: all  .5s ease-in-out;
+    opacity: 0.2;
+}
+@keyframes ballthrow{
+    0%{
+        transition: translateY(-150px);
+    }
+    30%{
+        transition: translateY(-150px);
+    }
+    60%{
+        transition: translateY(-150px);
+    }
+    80%{
+        transform: translateY(150px) 
+    }
+    100%{
+          transition: translateY(-150px);
+    }
+}

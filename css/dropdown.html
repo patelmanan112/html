@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+.note::before {
+  content: "★ ";
+  color: gold;
+
+}
+.notes::after{
+  content: "★ ";
+  color: rgb(19, 36, 226);
+}
+.item::before {
+  content: "• ";
+  color: gold;
+}
+.link::before {
+  content: " →";
+  color: blue;
+}.section-title::after {
+  content: "";
+  display: block;
+  width: 100px;
+  height: 2px;
+  background: black;
+  margin-top: 5px;
+}
+
+    </style>
+</head>
+<p class="note">Important message</p>
+
+<li class="item">Task 1</li>
+<span>hello</span>
+<span>hiii</span>
+<a href="#" class="link">Read More</a>
+<h2 class="section-title">About Us</h2>
+</body>
+</html>

@@ -1,0 +1,33 @@
+    .translate-example1:hover {
+    transform: skew(30deg, 10deg);
+    width: 100px;
+    height: 100px;
+    background-color: #1bf30c;
+    color: white;
+    padding: 10px;
+     transition: background-color 1.3s ease;
+     cursor: url(cursor.png);
+    }
+        .translate-example1:active {
+    transform: skew(30deg, 10deg);
+    width: 100px;
+    height: 100px;
+    background-color: #27b012;
+    color: white;
+    padding: 10px;
+        cursor: url(cursor.png);
+     transition: background-color 0.5s ease;
+    }
+    .translate-example1 {
+
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  color: white;
+  padding: 10px;
+  outline: 5px inset #3716ca;
+}
+ a:link { color: blue; text-decoration: none; }
+  a:visited { color: purple; }
+  a:hover { color: red; text-decoration: underline; }
+  a:active { color: green; }

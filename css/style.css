@@ -1,0 +1,47 @@
+.para1{
+    color: yellowgreen;
+    background: rgb(237, 237, 237);
+    border: 7px solid blanchedalmond;
+}
+#yoo{
+    font-weight: bolder;
+}
+table,td,th {
+    border: 2px solid rgb(254, 19, 19) ;
+text-align: center;
+border-collapse: collapse;
+color: rgb(174, 33, 33);
+}
+/*css para */
+/* .contain{
+    background-image: url(monument1.webp);
+    padding: 1px;
+    height: 500px;
+    width: 100%;
+    color: rgba(0, 0, 0, 0.3);
+    font-size: 16px;
+    font-size: 16px;
+  line-height: 1.5;
+  background-repeat: repeat-y;
+  background-attachment:local ;
+  background-position: 100px 200px;
+  background-size:contain;
+  overflow: auto;
+    background-origin: border-box;
+    border: 10px dotted black;
+    background-color: antiquewhite;
+    background-clip: padding-box; 
+} */
+body{
+    padding: 20px;
+ background-image: url(animal3.webp);
+ /* height: 3000px;*/
+ width: 80%; 
+ background-repeat: repeat;
+ background-attachment:scroll ;
+ background-size: 1000px 2000px;
+  background-color: rgb(166, 141, 161);
+
+}
+
+
